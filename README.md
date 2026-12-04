@@ -18,6 +18,6 @@ python -m http.server 8000
 
 - `index.html` 是唯一正文源，含 CSS、图表、公式、来源链接；无需外部字体、脚本或 CDN。
 - `figures/cover.svg` 为 1200×630 社交分享封面，可用浏览器或 Inkscape 导出 PNG。
-- 如需托管网页，可在合并后于 GitHub Settings → Pages 选择 main / root（仓库权限与 Pages 可用性以实际设置为准）。本提交不自动启用 Pages。
+- 如需托管网页，可直接于 GitHub Settings → Pages 选择 main / root（仓库权限与 Pages 可用性以实际设置为准）。仓库目前不自动启用 Pages。
 
-性能数值来自 MiniMax 报告，机制图为独立重绘；不宣称自行完成性能复现。图表与正文精简为 4 节、7 幅图，不复述完整模型训练报告。
+性能数值来自 MiniMax 报告，机制图为独立重绘；不宣称自行完成性能复现。正文面向关注 AI 技术但没有推理系统基础的读者：4 个主章节、7 幅编号图、可折叠的技术推导。开篇性能曲线由官方 PDF Figure 1(b) 的矢量坐标换算重绘，除原报告明确标注的性能点外均为近似读图数据。
